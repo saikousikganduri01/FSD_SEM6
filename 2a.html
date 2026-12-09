@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2a - HTML Tables</title>
+</head>
+<body>
+
+  <h1>Working of HTML Tables</h1>
+
+  <h2>Simple Table</h2>
+  <table border="1">
+    <tr>
+      <th>Roll No</th>
+      <th>Name</th>
+      <th>Marks</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Kousik</td>
+      <td>100</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Chaitanya</td>
+      <td>99</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Karthikeya</td>
+      <td>98</td>
+    </tr>
+  </table>
+
+  <h2>Table using rowspan and colspan</h2>
+  <table border="1">
+    <tr>
+      <th colspan="3">Student Details</th>
+    </tr>
+    <tr>
+      <th>Roll No</th>
+      <th>Name</th>
+      <th>Marks</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Kousik</td>
+      <td rowspan="2">99</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Chaitanya</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td colspan="2">Karthikeya results:On hold</td>
+    </tr>
+  </table>
+
+</body>
+</html>
